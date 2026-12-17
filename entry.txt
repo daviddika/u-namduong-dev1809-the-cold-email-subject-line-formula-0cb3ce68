@@ -1,0 +1,2 @@
+Formula: [First name], I made a [minutes]-min [deliverable] of [their artifact]: [specific finding]
+Example: Maya, I made a 2-min teardown of Loopwork's pricing page: the annual toggle hides your best plan
